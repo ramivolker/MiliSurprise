@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mili Surprise</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="icon" href="assets/favicon/favicon.ico" type="image/x-icon">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon/favicon-16x16.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon/favicon-32x32.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon/apple-touch-icon.png">
+    <link rel="manifest" href="assets/favicon/site.webmanifest">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Borel&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Borel&family=Damion&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <h1 class="mainText">💕 FELICES 7 MESES PRINCESA 💕</h1>
+    <p>Sos muy especial para mí y te amo muchísimo, por eso te hice esta página con mucho amor.</p>
+    <button id="surpriseBtn" class="mainButton">
+      <p class="mainButtonText">AVANZAR</p>
+    </button>
+  </div>
+
+  <img src="./assets/catGif.gif" alt="Gatito" class="catGif" />
+
+  <form class="marriageForm" id="marriageForm">
+
+      <h2 class="formTitle"><span class="mainFormText">FORMULARIO PARA <span class="princessColor">PRINCESAS</span></span> BUENAS, BONITAS Y ROMÁNTICAS</h2>
+
+      <div class="inputGroup">
+        <div class="field">
+        <label for="princessNameInput">Nombre de la princesa</label>
+        <input type="text" id="princessNameInput" required/>
+      </div>
+
+      <div class="field">
+        <label for="princessSurnameInput">Apellido de la princesa</label>
+        <input type="text" id="princessSurnameInput" required/>
+      </div>
+
+      <div class="field">
+        <label for="placeInput">Ciudad</label>
+        <input type="text" id="placeInput" placeholder="Ej: Rosario" required/>
+      </div>
+
+      <div id="liveDateTime" class="liveDateTime">
+        <span id="liveDate" class="liveDate"></span>
+        <span id="liveTime" class="liveTime"></span>
+      </div>
+
+      <button type="submit" class="mainButton boton2">
+        <p class="mainButtonText">LISTO</p>
+      </button>
+      </div>
+    </form>
+
+    <img src="./assets/snoopyFlowers.png" alt="Snoopy" class="snoopyHidden snoopyFlowers" id="snoopyFlowers1" />
+    <img src="./assets/snoopyFlowers.png" alt="Snoopy" class=" snoopyFlowers snoopyHidden" id="snoopyFlowers2" />
+
+
+
+    <div id="actaStage" class="actaStage hidden">
+      <img src="./assets/actaMatrimonio.webp" alt="Acta de matrimonio" class="actaBg" />
+
+      <span id="finalPrincessName" class="finalText finalPrincessName"></span>
+      <span id="finalPrincessSurname" class="finalText finalPrincessSurname"></span>
+
+      <span id="finalBoyfriendName" class="finalText finalBoyfriendName">Ramiro Volker</span>
+      <span id="finalPlace" class="finalText finalPlace"></span>
+
+      <span id="finalDay" class="finalText finalDay"></span>
+      <span id="finalHour" class="finalText finalHour"></span>
+    </div>
+
+
+
+    <div id="flyingLayer" class="flyingLayer"></div>
+
+
+
+  <script src="script.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+</body>
+</html>
